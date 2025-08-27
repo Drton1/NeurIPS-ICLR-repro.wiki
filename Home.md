@@ -3,7 +3,7 @@
 ## 论文复现
 - [GraphCL (ICLR 2020)](GraphCL-ICLR2020)
 - [SimCLR (ICML 2020)](SimCLR-ICML2020)
-
+[[GraphCL‐ICLR2020](https://github.com/Drton1/NeurIPS-ICLR-repro/wiki/GraphCL%E2%80%90ICLR2020)]
 ## 数学补坑
 - [PCA 推导](PCA-Math)
 - [KL 散度](KL-Divergence)
